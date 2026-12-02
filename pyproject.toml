@@ -12,6 +12,7 @@ dependencies = [
     "pillow",
     "datasets",
     "torch",
+    "torchvision",
 ]
 
 [project.urls]
